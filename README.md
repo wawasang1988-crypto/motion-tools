@@ -1,2 +1,3 @@
-# 动效工具箱
-我是一名动效师，平时做动画，也会把工作里重复、费时间的步骤做成顺手的小工具。希望它们能帮到遇到同样问题的人，让大家多留点时间打磨动画。
+# Spine tools
+
+I'm a motion designer. I build small tools for the repetitive parts of animation work, and I share them here so other animators can spend more time on the motion itself.
